@@ -1,0 +1,157 @@
+2026-11-26 13:03:42,067 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:03:42,067 | INFO | TelegramManager | Инициализация приложения
+2026-11-26 13:03:42,067 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:03:42,067 | INFO | TelegramManager | Ядро приложения готово к работе
+2026-11-26 13:03:42,067 | INFO | TelegramManager | Завершение работы приложения
+2026-11-26 13:28:46,916 | INFO | TelegramManager | [monitoring_test] Проверка работы системы мониторинга | account_id=None
+2026-11-26 13:32:11,802 | INFO | TelegramManager.Database | Инициализация базы данных
+2026-11-26 13:32:11,802 | INFO | TelegramManager.Database | Таблица проверена: accounts
+2026-11-26 13:32:11,802 | INFO | TelegramManager.Database | Таблица проверена: account_groups
+2026-11-26 13:32:11,802 | INFO | TelegramManager.Database | Таблица проверена: account_group_members
+2026-11-26 13:32:11,802 | INFO | TelegramManager.Database | Таблица проверена: account_checks
+2026-11-26 13:32:11,802 | INFO | TelegramManager.Database | Таблица проверена: operation_logs
+2026-11-26 13:32:11,802 | INFO | TelegramManager.Database | База данных успешно инициализирована
+2026-11-26 13:32:11,802 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:32:11,802 | INFO | TelegramManager | Приложение инициализировано
+2026-11-26 13:32:11,854 | INFO | telethon.crypto.aes | libssl detected, it will be used for encryption
+2026-11-26 13:32:11,880 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:32:11,880 | INFO | TelegramManager.Tasks | Планировщик запущен. Рабочих процессов: 10
+2026-11-26 13:32:14,561 | DEBUG | pywebview | Using Cocoa
+2026-11-26 13:32:14,625 | DEBUG | pywebview | Common path for local URLs: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:32:14,625 | DEBUG | pywebview | HTTP server root path: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:32:15,421 | DEBUG | pywebview | before_load event fired. injecting pywebview object
+2026-11-26 13:32:15,421 | DEBUG | pywebview | Loading JS files from /Users/vladislav/PycharmProjects/TelegramManager/.venv/lib/python3.14/site-packages/webview/js
+2026-11-26 13:32:15,446 | DEBUG | pywebview | _pywebviewready event fired
+2026-11-26 13:32:15,491 | DEBUG | pywebview | loaded event fired
+2026-11-26 13:33:36,326 | INFO | TelegramManager | Завершение работы приложения
+2026-11-26 13:33:36,327 | INFO | TelegramManager.Tasks | Планировщик остановлен
+2026-11-26 13:33:36,327 | INFO | TelegramManager | Приложение остановлено
+2026-11-26 13:34:50,327 | INFO | TelegramManager.Database | Инициализация базы данных
+2026-11-26 13:34:50,328 | INFO | TelegramManager.Database | Таблица проверена: accounts
+2026-11-26 13:34:50,328 | INFO | TelegramManager.Database | Таблица проверена: account_groups
+2026-11-26 13:34:50,328 | INFO | TelegramManager.Database | Таблица проверена: account_group_members
+2026-11-26 13:34:50,328 | INFO | TelegramManager.Database | Таблица проверена: account_checks
+2026-11-26 13:34:50,328 | INFO | TelegramManager.Database | Таблица проверена: operation_logs
+2026-11-26 13:34:50,328 | INFO | TelegramManager.Database | База данных успешно инициализирована
+2026-11-26 13:34:50,328 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:34:50,328 | INFO | TelegramManager | Приложение инициализировано
+2026-11-26 13:34:50,381 | INFO | telethon.crypto.aes | libssl detected, it will be used for encryption
+2026-11-26 13:34:50,408 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:34:50,408 | INFO | TelegramManager.Tasks | Планировщик запущен. Рабочих процессов: 10
+2026-11-26 13:34:50,478 | DEBUG | pywebview | Using Cocoa
+2026-11-26 13:34:50,523 | DEBUG | pywebview | Common path for local URLs: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:34:50,523 | DEBUG | pywebview | HTTP server root path: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:34:50,750 | DEBUG | pywebview | before_load event fired. injecting pywebview object
+2026-11-26 13:34:50,750 | DEBUG | pywebview | Loading JS files from /Users/vladislav/PycharmProjects/TelegramManager/.venv/lib/python3.14/site-packages/webview/js
+2026-11-26 13:34:50,824 | DEBUG | pywebview | _pywebviewready event fired
+2026-11-26 13:34:50,828 | DEBUG | pywebview | loaded event fired
+2026-11-26 13:35:39,692 | INFO | TelegramManager | Завершение работы приложения
+2026-11-26 13:35:39,693 | INFO | TelegramManager.Tasks | Планировщик остановлен
+2026-11-26 13:35:39,693 | INFO | TelegramManager | Приложение остановлено
+2026-11-26 13:40:48,079 | INFO | TelegramManager.Database | Инициализация базы данных
+2026-11-26 13:40:48,079 | INFO | TelegramManager.Database | Таблица проверена: accounts
+2026-11-26 13:40:48,079 | INFO | TelegramManager.Database | Таблица проверена: account_groups
+2026-11-26 13:40:48,079 | INFO | TelegramManager.Database | Таблица проверена: account_group_members
+2026-11-26 13:40:48,079 | INFO | TelegramManager.Database | Таблица проверена: account_checks
+2026-11-26 13:40:48,079 | INFO | TelegramManager.Database | Таблица проверена: operation_logs
+2026-11-26 13:40:48,079 | INFO | TelegramManager.Database | База данных успешно инициализирована
+2026-11-26 13:40:48,079 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:40:48,079 | INFO | TelegramManager | Приложение инициализировано
+2026-11-26 13:40:48,129 | INFO | telethon.crypto.aes | libssl detected, it will be used for encryption
+2026-11-26 13:40:48,156 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:40:48,156 | INFO | TelegramManager.Tasks | Планировщик запущен. Рабочих процессов: 10
+2026-11-26 13:40:48,223 | DEBUG | pywebview | Using Cocoa
+2026-11-26 13:40:48,272 | DEBUG | pywebview | Common path for local URLs: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:40:48,272 | DEBUG | pywebview | HTTP server root path: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:40:48,556 | DEBUG | pywebview | before_load event fired. injecting pywebview object
+2026-11-26 13:40:48,556 | DEBUG | pywebview | Loading JS files from /Users/vladislav/PycharmProjects/TelegramManager/.venv/lib/python3.14/site-packages/webview/js
+2026-11-26 13:40:48,578 | DEBUG | pywebview | _pywebviewready event fired
+2026-11-26 13:40:48,583 | DEBUG | pywebview | loaded event fired
+2026-11-26 13:41:03,674 | INFO | TelegramManager | Завершение работы приложения
+2026-11-26 13:41:03,675 | INFO | TelegramManager.Tasks | Планировщик остановлен
+2026-11-26 13:41:03,675 | INFO | TelegramManager | Приложение остановлено
+2026-11-26 13:41:36,279 | INFO | TelegramManager.Database | Инициализация базы данных
+2026-11-26 13:41:36,279 | INFO | TelegramManager.Database | Таблица проверена: accounts
+2026-11-26 13:41:36,279 | INFO | TelegramManager.Database | Таблица проверена: account_groups
+2026-11-26 13:41:36,279 | INFO | TelegramManager.Database | Таблица проверена: account_group_members
+2026-11-26 13:41:36,279 | INFO | TelegramManager.Database | Таблица проверена: account_checks
+2026-11-26 13:41:36,279 | INFO | TelegramManager.Database | Таблица проверена: operation_logs
+2026-11-26 13:41:36,279 | INFO | TelegramManager.Database | База данных успешно инициализирована
+2026-11-26 13:41:36,279 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:41:36,279 | INFO | TelegramManager | Приложение инициализировано
+2026-11-26 13:41:36,315 | INFO | telethon.crypto.aes | libssl detected, it will be used for encryption
+2026-11-26 13:41:36,328 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:41:36,328 | INFO | TelegramManager.Tasks | Планировщик запущен. Рабочих процессов: 10
+2026-11-26 13:41:36,373 | DEBUG | pywebview | Using Cocoa
+2026-11-26 13:41:36,415 | DEBUG | pywebview | Common path for local URLs: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:41:36,415 | DEBUG | pywebview | HTTP server root path: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:41:36,628 | DEBUG | pywebview | before_load event fired. injecting pywebview object
+2026-11-26 13:41:36,628 | DEBUG | pywebview | Loading JS files from /Users/vladislav/PycharmProjects/TelegramManager/.venv/lib/python3.14/site-packages/webview/js
+2026-11-26 13:41:36,700 | DEBUG | pywebview | _pywebviewready event fired
+2026-11-26 13:41:36,703 | DEBUG | pywebview | loaded event fired
+2026-11-26 13:41:59,791 | INFO | TelegramManager | Завершение работы приложения
+2026-11-26 13:41:59,792 | INFO | TelegramManager.Tasks | Планировщик остановлен
+2026-11-26 13:41:59,792 | INFO | TelegramManager | Приложение остановлено
+2026-11-26 13:42:56,764 | INFO | TelegramManager.Database | Инициализация базы данных
+2026-11-26 13:42:56,764 | INFO | TelegramManager.Database | Таблица проверена: accounts
+2026-11-26 13:42:56,765 | INFO | TelegramManager.Database | Таблица проверена: account_groups
+2026-11-26 13:42:56,765 | INFO | TelegramManager.Database | Таблица проверена: account_group_members
+2026-11-26 13:42:56,765 | INFO | TelegramManager.Database | Таблица проверена: account_checks
+2026-11-26 13:42:56,765 | INFO | TelegramManager.Database | Таблица проверена: operation_logs
+2026-11-26 13:42:56,765 | INFO | TelegramManager.Database | База данных успешно инициализирована
+2026-11-26 13:42:56,765 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:42:56,765 | INFO | TelegramManager | Приложение инициализировано
+2026-11-26 13:42:56,816 | INFO | telethon.crypto.aes | libssl detected, it will be used for encryption
+2026-11-26 13:42:56,844 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:42:56,844 | INFO | TelegramManager.Tasks | Планировщик запущен. Рабочих процессов: 10
+2026-11-26 13:42:56,910 | DEBUG | pywebview | Using Cocoa
+2026-11-26 13:42:56,951 | DEBUG | pywebview | Common path for local URLs: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:42:56,952 | DEBUG | pywebview | HTTP server root path: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:42:57,171 | DEBUG | pywebview | before_load event fired. injecting pywebview object
+2026-11-26 13:42:57,171 | DEBUG | pywebview | Loading JS files from /Users/vladislav/PycharmProjects/TelegramManager/.venv/lib/python3.14/site-packages/webview/js
+2026-11-26 13:42:57,243 | DEBUG | pywebview | _pywebviewready event fired
+2026-11-26 13:42:57,247 | DEBUG | pywebview | loaded event fired
+2026-11-26 13:43:02,758 | INFO | TelegramManager | Завершение работы приложения
+2026-11-26 13:43:02,759 | INFO | TelegramManager.Tasks | Планировщик остановлен
+2026-11-26 13:43:02,759 | INFO | TelegramManager | Приложение остановлено
+2026-11-26 13:44:51,097 | INFO | TelegramManager.Database | Инициализация базы данных
+2026-11-26 13:44:51,098 | INFO | TelegramManager.Database | Таблица проверена: accounts
+2026-11-26 13:44:51,098 | INFO | TelegramManager.Database | Таблица проверена: account_groups
+2026-11-26 13:44:51,098 | INFO | TelegramManager.Database | Таблица проверена: account_group_members
+2026-11-26 13:44:51,098 | INFO | TelegramManager.Database | Таблица проверена: account_checks
+2026-11-26 13:44:51,098 | INFO | TelegramManager.Database | Таблица проверена: operation_logs
+2026-11-26 13:44:51,098 | INFO | TelegramManager.Database | База данных успешно инициализирована
+2026-11-26 13:44:51,098 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:44:51,098 | INFO | TelegramManager | Приложение инициализировано
+2026-11-26 13:44:51,151 | INFO | telethon.crypto.aes | libssl detected, it will be used for encryption
+2026-11-26 13:44:51,179 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:44:51,179 | INFO | TelegramManager.Tasks | Планировщик запущен. Рабочих процессов: 10
+2026-11-26 13:44:51,248 | DEBUG | pywebview | Using Cocoa
+2026-11-26 13:44:51,300 | DEBUG | pywebview | Common path for local URLs: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:44:51,300 | DEBUG | pywebview | HTTP server root path: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:44:51,542 | DEBUG | pywebview | before_load event fired. injecting pywebview object
+2026-11-26 13:44:51,542 | DEBUG | pywebview | Loading JS files from /Users/vladislav/PycharmProjects/TelegramManager/.venv/lib/python3.14/site-packages/webview/js
+2026-11-26 13:44:51,618 | DEBUG | pywebview | _pywebviewready event fired
+2026-11-26 13:44:51,623 | DEBUG | pywebview | loaded event fired
+2026-11-26 13:45:35,004 | INFO | TelegramManager.Database | Инициализация базы данных
+2026-11-26 13:45:35,005 | INFO | TelegramManager.Database | Таблица проверена: accounts
+2026-11-26 13:45:35,005 | INFO | TelegramManager.Database | Таблица проверена: account_groups
+2026-11-26 13:45:35,005 | INFO | TelegramManager.Database | Таблица проверена: account_group_members
+2026-11-26 13:45:35,005 | INFO | TelegramManager.Database | Таблица проверена: account_checks
+2026-11-26 13:45:35,005 | INFO | TelegramManager.Database | Таблица проверена: operation_logs
+2026-11-26 13:45:35,005 | INFO | TelegramManager.Database | База данных успешно инициализирована
+2026-11-26 13:45:35,005 | INFO | TelegramManager | Telegram Account Manager v1.0.0
+2026-11-26 13:45:35,005 | INFO | TelegramManager | Приложение инициализировано
+2026-11-26 13:45:35,057 | INFO | telethon.crypto.aes | libssl detected, it will be used for encryption
+2026-11-26 13:45:35,083 | INFO | TelegramManager | Приложение запущено
+2026-11-26 13:45:35,084 | INFO | TelegramManager.Tasks | Планировщик запущен. Рабочих процессов: 10
+2026-11-26 13:45:35,141 | DEBUG | pywebview | Using Cocoa
+2026-11-26 13:45:35,185 | DEBUG | pywebview | Common path for local URLs: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:45:35,185 | DEBUG | pywebview | HTTP server root path: /Users/vladislav/PycharmProjects/TelegramManager/frontend
+2026-11-26 13:45:35,437 | DEBUG | pywebview | before_load event fired. injecting pywebview object
+2026-11-26 13:45:35,437 | DEBUG | pywebview | Loading JS files from /Users/vladislav/PycharmProjects/TelegramManager/.venv/lib/python3.14/site-packages/webview/js
+2026-11-26 13:45:35,457 | DEBUG | pywebview | _pywebviewready event fired
+2026-11-26 13:45:35,462 | DEBUG | pywebview | loaded event fired
+2026-11-26 13:45:39,783 | INFO | TelegramManager | Завершение работы приложения
+2026-11-26 13:45:39,784 | INFO | TelegramManager.Tasks | Планировщик остановлен
+2026-11-26 13:45:39,784 | INFO | TelegramManager | Приложение остановлено
